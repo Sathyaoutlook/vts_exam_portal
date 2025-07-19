@@ -1,0 +1,494 @@
+/* Manager.css */
+
+.manager-dashboard {
+  width: 89%;
+  min-height: 100vh;
+  margin-left: 325px;
+}
+
+.manager-main {
+  padding: 0;
+}
+
+.manager-content {
+  padding: 25px 30px;
+  min-height: 100vh;
+}
+
+.manager-header {
+  margin-bottom: 30px;
+}
+
+.manager-title {
+  font-size: 2.2rem;
+  font-weight: 600;
+  color: #2c3e50;
+  margin-bottom: 8px;
+}
+
+.manager-date {
+  color: #7f8c8d;
+  font-size: 1rem;
+  margin: 0;
+  font-weight: 400;
+}
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 20px;
+}
+
+.search-container {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.search-input {
+  border: 1px solid #e0e0e0;
+  border-radius: 25px;
+  padding: 12px 50px 12px 20px;
+  width: 280px;
+  font-size: 0.95rem;
+  background-color: white;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.search-input:focus {
+  outline: none;
+  border-color: #9ACD32;
+  box-shadow: 0 0 0 3px rgba(154, 205, 50, 0.1);
+}
+
+.search-btn {
+  position: absolute;
+  right: 8px;
+  background: #9ACD32;
+  border: none;
+  border-radius: 50%;
+  width: 35px;
+  height: 35px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.search-btn:hover {
+  background: #8BC34A;
+}
+
+.notification-icon {
+  position: relative;
+  cursor: pointer;
+}
+
+.notification-icon i {
+  font-size: 1.3rem;
+  color: #95a5a6;
+}
+
+.notification-badge {
+  position: absolute;
+  top: -8px;
+  right: -8px;
+  background: #e74c3c;
+  color: white;
+  border-radius: 50%;
+  width: 20px;
+  height: 20px;
+  font-size: 0.75rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+}
+
+.user-avatar {
+  cursor: pointer;
+}
+
+.avatar-img {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #ecf0f1;
+}
+
+/* Stats Section */
+.stats-section {
+  margin-bottom: 30px;
+}
+
+.stat-card {
+  background: white;
+  border-radius: 18px;
+  padding: 25px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  height: 110px;
+  transition: transform 0.3s ease;
+}
+
+.stat-card:hover {
+  transform: translateY(-2px);
+}
+
+.stat-card.total-trainees {
+  background: linear-gradient(135deg, #FFF3CD 0%, #FFE4A3 100%);
+}
+
+.stat-card.active-courses {
+  background: linear-gradient(135deg, #D4F4DD 0%, #B8E6C1 100%);
+}
+
+.stat-card.upcoming-exams {
+  background: linear-gradient(135deg, #E8D5FF 0%, #D1B3FF 100%);
+}
+
+.stat-content h6 {
+  margin: 0;
+  font-size: 0.95rem;
+  color: #6c757d;
+  font-weight: 500;
+  margin-bottom: 8px;
+}
+
+.stat-content h2 {
+  margin: 0;
+  font-size: 2.2rem;
+  font-weight: 700;
+  color: #2c3e50;
+}
+
+.stat-icon {
+  background: rgba(255, 255, 255, 0.9);
+  border-radius: 50%;
+  width: 55px;
+  height: 55px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.4rem;
+  color: #6c757d;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+/* Content Section */
+.content-section {
+  margin-top: 30px;
+}
+
+.section-card {
+  background: white;
+  border-radius: 18px;
+  padding: 25px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  height: 420px;
+  display: flex;
+  flex-direction: column;
+  margin-top: 35px;
+}
+
+.section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+  position: relative;
+  bottom: 65px;
+}
+
+.section-header h5 {
+  margin: 0;
+  font-weight: 600;
+  color: #2c3e50;
+  font-size: 1.1rem;
+}
+
+.view-all-btn {
+  color: #3498db;
+  text-decoration: none;
+  font-size: 0.9rem;
+  padding: 0;
+  font-weight: 500;
+}
+
+.view-all-btn:hover {
+  color: #2980b9;
+  text-decoration: underline;
+}
+
+/* Trainers Section */
+.trainers-section {
+  background: #D8F275;
+}
+
+.trainers-list {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  position: relative;
+}
+
+.trainer-item {
+  border-radius: 12px;
+  padding: 18px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: transform 0.2s ease;
+}
+
+.trainer-item:hover {
+  transform: translateY(-1px);
+}
+
+.trainer-info {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.trainer-avatar {
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #fff;
+}
+
+.trainer-details h6 {
+  margin: 0;
+  font-weight: 600;
+  color: #2c3e50;
+  font-size: 1rem;
+}
+
+.trainer-details p {
+  margin: 0;
+  color: #7f8c8d;
+  font-size: 0.9rem;
+  margin-top: 2px;
+}
+
+.trainer-count span {
+  background: #ecf0f1;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  color: #5d6d7e;
+  font-weight: 500;
+}
+
+.add-trainer-btn {
+  background: #2c3e50;
+  color: white;
+  border: none;
+  border-radius: 12px;
+  padding: 15px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  margin-top: auto;
+  transition: background-color 0.3s ease;
+  position: absolute;
+  right: 5px;
+  top: -50px;
+}
+
+.add-trainer-btn:hover {
+  background: #34495e;
+  color: white;
+}
+
+/* Exams Section */
+.exams-section {
+  background: #D8F275;
+
+}
+
+.exams-list {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.exam-item {
+  border-radius: 12px;
+  padding: 22px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border: 1px solid blue;
+  transition: transform 0.2s ease;
+}
+
+.exam-item:hover {
+  transform: translateY(-1px);
+}
+
+.exam-info h6 {
+  margin: 0 0 12px 0;
+  font-weight: 600;
+  color: #2c3e50;
+  font-size: 1rem;
+}
+
+.exam-info p {
+  margin: 0;
+  color: #7f8c8d;
+  font-size: 0.9rem;
+  margin-bottom: 4px;
+}
+
+.upload-btn {
+  background: #3498db;
+  color: white;
+  border: none;
+  border-radius: 25px;
+  padding: 10px 20px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  transition: background-color 0.3s ease;
+}
+
+.upload-btn:hover {
+  background: #2980b9;
+  color: white;
+}
+
+.view-btn {
+  background: transparent;
+  color: #3498db;
+  border: 2px solid #3498db;
+  border-radius: 25px;
+  padding: 8px 20px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.view-btn:hover {
+  background: #3498db;
+  color: white;
+}
+
+/* Responsive Design */
+@media (max-width: 1199px) {
+  .manager-content {
+    padding: 20px 25px;
+  }
+  
+  .search-input {
+    width: 220px;
+  }
+}
+
+@media (max-width: 991px) {
+  .manager-content {
+    padding: 20px;
+  }
+  
+  .header-actions {
+    justify-content: center;
+    margin-top: 20px;
+  }
+  
+  .search-input {
+    width: 200px;
+  }
+  
+  .section-card {
+    height: auto;
+    min-height: 350px;
+  }
+}
+
+@media (max-width: 767px) {
+  .manager-title {
+    font-size: 1.8rem;
+  }
+  
+  .header-actions {
+    flex-direction: column;
+    gap: 15px;
+  }
+  
+  .search-input {
+    width: 100%;
+    max-width: 300px;
+  }
+  
+  .trainer-item, .exam-item {
+    flex-direction: column;
+    gap: 15px;
+    text-align: center;
+  }
+  
+  .trainer-info {
+    flex-direction: column;
+    gap: 10px;
+  }
+  
+  .stat-card {
+    height: 90px;
+    padding: 20px;
+  }
+  
+  .stat-content h2 {
+    font-size: 1.8rem;
+  }
+  
+  .stat-icon {
+    width: 45px;
+    height: 45px;
+  }
+}
+
+@media (max-width: 575px) {
+  .manager-content {
+    padding: 15px;
+  }
+  
+  .manager-title {
+    font-size: 1.5rem;
+  }
+  
+  .stat-card {
+    height: 80px;
+    padding: 15px;
+  }
+  
+  .stat-content h2 {
+    font-size: 1.5rem;
+  }
+  
+  .search-input {
+    width: 100%;
+  }
+  
+  .section-card {
+    padding: 20px;
+  }
+}
+
+@media (max-width: 991.98px) {
+  .manager-dashboard {
+    margin-left: 0px !important;
+    width: 100% !important;
+  }
+
+  .manager-main {
+    padding-left: 0 !important;
+    width: 100%;
+  }
+}

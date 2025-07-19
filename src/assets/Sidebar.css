@@ -1,0 +1,19 @@
+.hover-bg-secondary:hover {
+  background-color: #343a40 !important;
+}
+
+.translate-x-n100 {
+  transform: translateX(-100%) !important;
+}
+
+.translate-x-0 {
+  transform: translateX(0) !important;
+}
+
+@media (min-width: 992px) {
+  .translate-x-n100,
+  .translate-x-0 {
+    transform: translateX(0) !important;
+  }
+}
+
